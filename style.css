@@ -1,0 +1,217 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4; /* यह पेज का बैकग्राउंड कलर है, आप इसे बदल सकते हैं */
+}
+
+.navbar {
+  background-color: #34495e; /* नेविगेशन बार का बैकग्राउंड कलर */
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center; /* लिंक को बीच में लाने के लिए */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px; /* लिंक के बीच की दूरी */
+}
+
+.nav-links a {
+  color: #ecf0f1; /* लिंक का टेक्स्ट कलर */
+  text-decoration: none; /* लिंक के नीचे की लाइन हटाने के लिए */
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: color 0.3s ease; /* माउस ले जाने पर कलर बदलने का प्रभाव */
+}
+
+.nav-links a:hover {
+  color: #2ecc71; /* माउस ले जाने पर लिंक का कलर */
+}
+.main-image {
+  display: block; /* ब्लॉक एलिमेंट ताकि यह सेंटर में आ सके */
+  margin: 20px auto; /* ऊपर और नीचे 40px का मार्जिन और सेंटर में */
+  width: 200px; /* इमेज की चौड़ाई */
+  height: 200px; /* इमेज की ऊंचाई, चौड़ाई के बराबर रखें */
+  object-fit: cover; /* इमेज को सही अनुपात में रखने के लिए */
+  border-radius: 50%; /* **इसे गोल आकार देने के लिए** */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* एक अच्छी शैडो */
+  border: 5px solid #fff; /* सफेद बॉर्डर */
+}
+.skills-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 50px auto;
+  flex-wrap: wrap;
+}
+
+.skills-column {
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  max-width: 400px;
+  text-align: center;
+}
+
+.skills-column h2 {
+  color: #34495e;
+  font-size: 1.8rem;
+  border-bottom: 3px solid #2ecc71;
+  display: inline-block;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+}
+
+/* --- नया CSS: स्किल्स को 3-3 के ग्रुप में करने के लिए --- */
+.skills-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* स्किल्स के बीच की दूरी */
+  margin-bottom: 20px;
+}
+
+.skill-item {
+  background-color: #ecf0f1;
+  color: #34495e;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  flex: 1; /* हर आइटम को बराबर जगह देने के लिए */
+  text-align: center;
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+  background-color: #2ecc71;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.projects-section {
+  text-align: center;
+  padding: 30px 10px;
+  background-color: #fff;
+}
+
+.projects-section h2 {
+  color: #34495e;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* ग्रिड लेआउट */
+  gap: 20px; /* कार्ड के बीच की दूरी */
+  justify-content: center;
+}
+
+.project-card {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  overflow: hidden; /* इमेज को कार्ड के अंदर रखने के लिए */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px); /* माउस ले जाने पर कार्ड थोड़ा ऊपर उठने का प्रभाव */
+}
+
+.project-image {
+  width: 100%;
+  height: 200px; /* इमेज की निश्चित ऊंचाई */
+  object-fit: cover; /* इमेज को सही अनुपात में फिट करने के लिए */
+}
+
+.project-card h3 {
+  color: #34495e;
+  font-size: 1.5rem;
+  margin: 15px 0 10px;
+}
+
+.project-card p {
+  color: #777;
+  font-size: 1rem;
+  padding: 0 20px;
+}
+
+.project-link {
+  display: inline-block;
+  background-color: #2ecc71;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 20px 0;
+  transition: background-color 0.3s ease;
+}
+
+.project-link:hover {
+  background-color: #27ae60;
+}
+
+/* Education Section Styling */
+.education-grid {
+    display: flex; /* सभी कार्ड्स को एक लाइन में रखने के लिए */
+    flex-wrap: wrap; /* जब स्क्रीन छोटी हो तो कार्ड्स को नीचे लाने के लिए */
+    justify-content: center; /* कार्ड्स को बीच में रखने के लिए */
+    gap: 40px; /* कार्ड्स के बीच की दूरी */
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.education-card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* कार्ड पर हल्का शैडो देने के लिए */
+    text-align: left;
+    max-width: 350px;
+    transition: transform 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-5px); /* माउस ले जाने पर हल्का ऊपर उठाने के लिए */
+}
+
+.education-card h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+
+.contact-links {
+    margin-top: 20px;
+}
+
+.contact-link-btn {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 12px 30px;
+    background-color: var(--link-color);
+    color: #100e0e;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.contact-link-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Footer */
+footer {
+    background: var(--primary-color);
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 40px;
+}
